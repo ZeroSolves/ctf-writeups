@@ -193,9 +193,9 @@ After all that reversing — unpacking PyInstaller, decompressing UPX, reading 3
 
 ![Valid Serial GUI](valid_serial_gui.png)
 
-"Serial key accepted!" followed by `<Insert Premium Cat Video>`. That's it. The challenge promised a "super duper premium cat video" for $500 and we got an HTML placeholder tag. We went through all that trouble for angle brackets. At least we got "Congrats! You're amazing at this!" and a progress bar that goes nowhere.
+"Serial key accepted!" followed by `<Insert Premium Cat Video>`. The challenge advertised a "super duper premium cat video" for $500, and the actual payoff is an HTML placeholder tag.
 
-The GUI confirms our serial `6K4G-BBGG-9704-00MG` is valid, and you can see HYBREAD's Serial Key Validator title partially visible on the right. This is what the challenge looks like when you actually run it under Wine — the retro purple/magenta aesthetic with the neon green text is a nice touch.
+The GUI confirms our serial `6K4G-BBGG-9704-00MG` is valid — this is the challenge running under Wine.
 
 ## Multiple Valid Serials
 

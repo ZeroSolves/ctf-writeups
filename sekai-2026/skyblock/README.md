@@ -56,5 +56,3 @@ that round-trips through the mispriced liquidity bot for a real profit.
 ```
 SEKAI{sekai-craft-is-back-in-business-:sunglasses:}
 ```
-
-Note: `:sunglasses:` is literal text in the flag (not an emoji), and there is a hyphen right before it.

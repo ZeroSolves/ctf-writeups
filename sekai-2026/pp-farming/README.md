@@ -106,8 +106,8 @@ SEKAI{3Z_re3ntr4ncy_atTack5}
 ## Part 2 — PP Farming 2
 
 The sequel's description read *"I fixed the issue. I think..."* — and the handout zip was
-**AES-encrypted**, with a nice touch: the password is the Part 1 flag. It's a small reward for
-having actually solved the first half, and a clue that the two challenges are linked:
+**AES-encrypted**, and the password is the Part 1 flag — so you can only open it once you've
+solved the first half, which also signals the two challenges are linked:
 
 ```bash
 7z x -p'SEKAI{3Z_re3ntr4ncy_atTack5}' blockchain_pp-farming-2.zip

@@ -158,7 +158,7 @@ Flag:     flag{FSM_1s_S0_c0000l}
 
 The main challenge is the sheer scale — 10MB binary with ~97K functions. But the FSM structure is completely regular, so once you spot the pattern (each state checks 1-2 chars, transitions or fails), parsing it is mechanical. The flag decryption `g_flag_data[state] ^ (state & 0xFF) ^ 0xAA` happens as a side effect of walking the correct path.
 
-Fun fact: if you run the binary with no arguments, it rickrolls you via `ShellExecuteA("open", "https://www.youtube.com/watch?v=dQw4w9WgXcQ")`.
+If you run the binary with no arguments, it rickrolls you via `ShellExecuteA("open", "https://www.youtube.com/watch?v=dQw4w9WgXcQ")`.
 
 ## Files
 
