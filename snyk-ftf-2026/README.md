@@ -1,6 +1,6 @@
 # Snyk Fetch the Flag 2026
 
-Writeups from [Snyk Fetch the Flag 2026](https://ctf.snyk.io/).
+Writeups from [Snyk Fetch the Flag 2026](https://ctf.snyk.io/). Team **ZeroSolves** — 26th place.
 
 ## Web / AI
 
